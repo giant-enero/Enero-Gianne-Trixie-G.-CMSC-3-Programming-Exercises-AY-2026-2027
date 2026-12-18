@@ -1,6 +1,6 @@
 # Enero-Gianne-Trixie-G.-CMSC-3-Programming-Exercises-AY-2026-2027
 
-Note for Lab 6 and Lab 7:
+Note for Lab 6 and Lab 7 (to avoid confusion, since it was instructed to improve the existing profile-styled.html and style.css from Lab 6 to Lab 7):
 
 For Lab Act 7:The updated profile-styled.html and style.css are inside the folder Enero-CMSC-3-Lab-6.
 (Only pbb.html is inside Enero-CMSC-3-Lab-6.)
